@@ -96,31 +96,35 @@
 </div>
 <!-- Capacity Radio Cards -->
 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
-<label class="relative flex flex-col p-4 rounded-xl border-2 border-fal-gold bg-fal-gold-light/20 cursor-pointer hover:bg-fal-gold-light/30 transition-all group">
+<label class="group relative flex flex-col p-4 rounded-xl border border-outline-variant/60 bg-surface hover:bg-surface-container-low has-[:checked]:border-2 has-[:checked]:border-fal-gold has-[:checked]:bg-fal-gold-light/25 cursor-pointer transition-all">
 <input checked="" class="peer sr-only" name="applicant_capacity" onchange="toggleCapacityFields(this.value)" type="radio" value="owner"/>
 <div class="flex items-center justify-between mb-2">
 <span class="material-symbols-outlined text-navy-deep text-2xl group-hover:scale-110 transition-transform">person_pin</span>
-<span class="w-4 h-4 rounded-full border-2 border-fal-gold flex items-center justify-center peer-checked:bg-fal-gold">
-<span class="w-2 h-2 rounded-full bg-navy-deep hidden peer-checked:block"></span>
+<span class="w-4 h-4 rounded-full border-2 border-outline-variant group-has-[:checked]:border-fal-gold group-has-[:checked]:bg-fal-gold/20 flex items-center justify-center transition-all">
+<span class="w-2 h-2 rounded-full bg-navy-deep scale-0 group-has-[:checked]:scale-100 transition-transform"></span>
 </span>
 </div>
 <span class="font-label-lg text-label-lg text-navy-deep font-bold">مالك العقار الأصيل</span>
 <span class="font-caption text-caption text-on-surface-variant mt-1">الصك الإلكتروني مسجل باسمي مباشرة</span>
 </label>
-<label class="relative flex flex-col p-4 rounded-xl border border-outline-variant/60 bg-surface hover:bg-surface-container-low cursor-pointer transition-all group">
+<label class="group relative flex flex-col p-4 rounded-xl border border-outline-variant/60 bg-surface hover:bg-surface-container-low has-[:checked]:border-2 has-[:checked]:border-fal-gold has-[:checked]:bg-fal-gold-light/25 cursor-pointer transition-all">
 <input class="peer sr-only" name="applicant_capacity" onchange="toggleCapacityFields(this.value)" type="radio" value="agent"/>
 <div class="flex items-center justify-between mb-2">
 <span class="material-symbols-outlined text-navy-deep text-2xl group-hover:scale-110 transition-transform">assignment_ind</span>
-<span class="w-4 h-4 rounded-full border border-outline-variant flex items-center justify-center"></span>
+<span class="w-4 h-4 rounded-full border-2 border-outline-variant group-has-[:checked]:border-fal-gold group-has-[:checked]:bg-fal-gold/20 flex items-center justify-center transition-all">
+<span class="w-2 h-2 rounded-full bg-navy-deep scale-0 group-has-[:checked]:scale-100 transition-transform"></span>
+</span>
 </div>
 <span class="font-label-lg text-label-lg text-navy-deep font-bold">وكيل شرعي / قريب</span>
 <span class="font-caption text-caption text-on-surface-variant mt-1">بموجب وكالة شرعية صادرة من ناجز</span>
 </label>
-<label class="relative flex flex-col p-4 rounded-xl border border-outline-variant/60 bg-surface hover:bg-surface-container-low cursor-pointer transition-all group">
+<label class="group relative flex flex-col p-4 rounded-xl border border-outline-variant/60 bg-surface hover:bg-surface-container-low has-[:checked]:border-2 has-[:checked]:border-fal-gold has-[:checked]:bg-fal-gold-light/25 cursor-pointer transition-all">
 <input class="peer sr-only" name="applicant_capacity" onchange="toggleCapacityFields(this.value)" type="radio" value="broker"/>
 <div class="flex items-center justify-between mb-2">
 <span class="material-symbols-outlined text-navy-deep text-2xl group-hover:scale-110 transition-transform">badge</span>
-<span class="w-4 h-4 rounded-full border border-outline-variant flex items-center justify-center"></span>
+<span class="w-4 h-4 rounded-full border-2 border-outline-variant group-has-[:checked]:border-fal-gold group-has-[:checked]:bg-fal-gold/20 flex items-center justify-center transition-all">
+<span class="w-2 h-2 rounded-full bg-navy-deep scale-0 group-has-[:checked]:scale-100 transition-transform"></span>
+</span>
 </div>
 <span class="font-label-lg text-label-lg text-navy-deep font-bold">وسيط عقاري مرخص</span>
 <span class="font-caption text-caption text-on-surface-variant mt-1">أحمل رخصة فال سارية لإبرام شراكة</span>
