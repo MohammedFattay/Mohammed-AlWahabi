@@ -192,7 +192,59 @@
     }
   };
 
+  function injectPrototypeBanner() {
+    if (document.getElementById('prototype-top-banner')) return;
+
+    const banner = document.createElement('div');
+    banner.id = 'prototype-top-banner';
+    banner.setAttribute('role', 'status');
+    banner.className =
+      'w-full bg-navy-deep text-warm-ivory border-b border-fal-gold/40 px-3 py-1.5 text-center print:hidden';
+    banner.innerHTML = `
+      <div class="max-w-7xl mx-auto flex items-center justify-center gap-2 text-[11px] sm:text-xs font-medium tracking-wide leading-snug">
+        <span class="material-symbols-outlined text-fal-gold text-[15px] shrink-0" style="font-variation-settings:'FILL' 1;">design_services</span>
+        <span>نموذج تطوير مقترح — نسخة خاصة للمعاينة والتقييم — غير رسمي</span>
+      </div>
+    `;
+
+    const header = document.querySelector('header');
+    if (header) {
+      header.insertBefore(banner, header.firstChild);
+      const main = document.querySelector('main');
+      if (main) {
+        const adjustMainPadding = () => {
+          const bannerHeight = banner.offsetHeight || 0;
+          if (!main.dataset.basePt) {
+            main.dataset.basePt = String(parseFloat(getComputedStyle(main).paddingTop) || 0);
+          }
+          main.style.paddingTop = `${parseFloat(main.dataset.basePt) + bannerHeight}px`;
+        };
+        adjustMainPadding();
+        window.addEventListener('resize', adjustMainPadding);
+      }
+    } else {
+      document.body.insertBefore(banner, document.body.firstChild);
+    }
+  }
+
+  function injectPrototypeFooterNote() {
+    if (document.getElementById('prototype-footer-note')) return;
+    const footer = document.querySelector('footer');
+    if (!footer) return;
+
+    const note = document.createElement('div');
+    note.id = 'prototype-footer-note';
+    note.className =
+      'mt-4 pt-3 border-t border-fal-gold/20 text-center text-[11px] text-secondary font-caption tracking-wide print:hidden';
+    note.textContent = 'تصور رقمي مستقل — نموذج تجريبي غير رسمي';
+
+    const container = footer.querySelector('.max-w-7xl') || footer;
+    container.appendChild(note);
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
+    injectPrototypeBanner();
+    injectPrototypeFooterNote();
     injectMobileDrawer();
     injectMobileBottomNav();
   });
