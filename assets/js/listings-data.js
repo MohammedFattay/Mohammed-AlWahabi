@@ -41,10 +41,10 @@ window.PROPERTIES_DATA = {
       "assets/images/listings/listing-71/1.jpg",
       "assets/images/listings/listing-71/2.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 25.0342941,
+    "lng": 47.2876434,
     "mapsShortUrl": "https://maps.app.goo.gl/iVsdojdQYmkTuDGH7",
-    "directionsUrl": "https://maps.app.goo.gl/iVsdojdQYmkTuDGH7",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=25.0342941,47.2876434",
     "adLicense": "7201232544",
     "adExpiry": "19/07/2027",
     "falLicense": "1100008160",
@@ -137,7 +137,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "2,000 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "25.0342941,47.2876434"
   },
   "1": {
     "id": "1",
@@ -282,7 +283,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "312.5 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "26.179498,50.145604"
   },
   "13": {
     "id": "13",
@@ -328,7 +330,7 @@ window.PROPERTIES_DATA = {
     "lat": null,
     "lng": null,
     "mapsShortUrl": "https://maps.app.goo.gl/qpL29pkRoHSLGfBH7",
-    "directionsUrl": "https://maps.app.goo.gl/qpL29pkRoHSLGfBH7",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=%D8%AF%D8%A7%D8%B1%20%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B9%D8%B1%D8%8C%20Jamia%2C%204995%20At%20Taif%20Rd%2C%207096%2C%20Mecca",
     "adLicense": "7100283139",
     "adExpiry": "13/05/2027",
     "falLicense": "1100018614",
@@ -427,7 +429,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "—."
       }
-    ]
+    ],
+    "mapEmbedQuery": "دار المشاعر، Jamia, 4995 At Taif Rd, 7096, Mecca"
   },
   "73": {
     "id": "73",
@@ -470,10 +473,10 @@ window.PROPERTIES_DATA = {
       "assets/images/listings/listing-73/1.jpg",
       "assets/images/listings/listing-73/2.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 24.4063854,
+    "lng": 46.8079946,
     "mapsShortUrl": "https://maps.app.goo.gl/CVQQ8yPejiHewetd9",
-    "directionsUrl": "https://maps.app.goo.gl/CVQQ8yPejiHewetd9",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=24.4063854,46.8079946",
     "adLicense": "7201237645",
     "adExpiry": "19/07/2027",
     "falLicense": "1100008160",
@@ -566,7 +569,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "900 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.4063854,46.8079946"
   },
   "72": {
     "id": "72",
@@ -608,10 +612,10 @@ window.PROPERTIES_DATA = {
     "images": [
       "assets/images/listings/listing-72/1.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 26.0478204,
+    "lng": 43.5545079,
     "mapsShortUrl": "https://maps.app.goo.gl/fCgFFrzvsPWMLFDi9",
-    "directionsUrl": "https://maps.app.goo.gl/fCgFFrzvsPWMLFDi9",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=26.0478204,43.5545079",
     "adLicense": "7201238229",
     "adExpiry": "—",
     "falLicense": "1100008160",
@@ -704,7 +708,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "3,919.84 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "26.0478204,43.5545079"
   },
   "16": {
     "id": "16",
@@ -848,7 +853,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "482 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "26.16223,50.150428"
   },
   "74": {
     "id": "74",
@@ -1007,7 +1013,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "160 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.848311,46.900812"
   },
   "8": {
     "id": "8",
@@ -1054,7 +1061,7 @@ window.PROPERTIES_DATA = {
     "lat": null,
     "lng": null,
     "mapsShortUrl": "https://maps.app.goo.gl/BYqH93xdPQ1ASxycA",
-    "directionsUrl": "https://maps.app.goo.gl/BYqH93xdPQ1ASxycA",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=Joud%20residence%205%2C%20RASB7708%D8%8C%207708%20%D9%88%D8%A7%D8%AF%D9%8A%20%D8%A7%D9%84%D8%B4%D9%88%D9%83%D8%A9%D8%8C%202331%D8%8C%20%D8%AD%D9%8A%20%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D9%81%D8%A9%D8%8C%2C%20Riyadh%2013315",
     "adLicense": "7100305167",
     "adExpiry": "—",
     "falLicense": "1100018614",
@@ -1153,7 +1160,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "115 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "Joud residence 5, RASB7708، 7708 وادي الشوكة، 2331، حي الصحافة،, Riyadh 13315"
   },
   "3": {
     "id": "3",
@@ -1291,7 +1299,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "846 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "25.1074444,46.4194167"
   },
   "9": {
     "id": "9",
@@ -1333,10 +1342,10 @@ window.PROPERTIES_DATA = {
     "images": [
       "assets/images/listings/listing-9/1.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 24.807768,
+    "lng": 46.592712,
     "mapsShortUrl": "https://maps.app.goo.gl/Lv7nrwtMova8m2is7",
-    "directionsUrl": "https://maps.app.goo.gl/Lv7nrwtMova8m2is7",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=24.807768,46.592712",
     "adLicense": "7100289911",
     "adExpiry": "07/12/2026",
     "falLicense": "1100018614",
@@ -1435,7 +1444,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "450 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.807768,46.592712"
   },
   "10": {
     "id": "10",
@@ -1479,10 +1489,10 @@ window.PROPERTIES_DATA = {
       "assets/images/listings/listing-10/2.jpg",
       "assets/images/listings/listing-10/3.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 24.8154938,
+    "lng": 46.5902106,
     "mapsShortUrl": "https://maps.app.goo.gl/PpCsLavr1pQXzcwt6",
-    "directionsUrl": "https://maps.app.goo.gl/PpCsLavr1pQXzcwt6",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=24.8154938,46.5902106",
     "adLicense": "7201206747",
     "adExpiry": "31/12/2026",
     "falLicense": "1100008160",
@@ -1581,7 +1591,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "174.12 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.8154938,46.5902106"
   },
   "70": {
     "id": "70",
@@ -1719,7 +1730,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "720 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.5342556,46.7153414"
   },
   "69": {
     "id": "69",
@@ -1761,10 +1773,10 @@ window.PROPERTIES_DATA = {
     "images": [
       "assets/images/listings/listing-69/1.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 24.6673056,
+    "lng": 46.75525,
     "mapsShortUrl": "https://maps.app.goo.gl/guqQ6R8kJqfShVaQ7",
-    "directionsUrl": "https://maps.app.goo.gl/guqQ6R8kJqfShVaQ7",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=24.6673056,46.75525",
     "adLicense": "7201030864",
     "adExpiry": "05/01/2027",
     "falLicense": "1200010084",
@@ -1863,7 +1875,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "619 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.6673056,46.75525"
   },
   "68": {
     "id": "68",
@@ -2001,7 +2014,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "774 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "25.1074444,46.4194167"
   },
   "5": {
     "id": "5",
@@ -2045,10 +2059,10 @@ window.PROPERTIES_DATA = {
       "assets/images/listings/listing-5/2.jpg",
       "assets/images/listings/listing-5/3.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 24.6891686,
+    "lng": 46.8348844,
     "mapsShortUrl": "https://maps.app.goo.gl/okqJ26B3kNJCWQqq6",
-    "directionsUrl": "https://maps.app.goo.gl/okqJ26B3kNJCWQqq6",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=24.6891686,46.8348844",
     "adLicense": "7100316077",
     "adExpiry": "30/11/2026",
     "falLicense": "1100018614",
@@ -2147,7 +2161,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "200 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.6891686,46.8348844"
   },
   "6": {
     "id": "6",
@@ -2191,10 +2206,10 @@ window.PROPERTIES_DATA = {
       "assets/images/listings/listing-6/2.jpg",
       "assets/images/listings/listing-6/3.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 24.5528221,
+    "lng": 46.6102524,
     "mapsShortUrl": "https://maps.app.goo.gl/CPX6LRqPM5c5x2Ec9",
-    "directionsUrl": "https://maps.app.goo.gl/CPX6LRqPM5c5x2Ec9",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=24.5528221,46.6102524",
     "adLicense": "7100311339",
     "adExpiry": "—",
     "falLicense": "1100018614",
@@ -2293,7 +2308,8 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "900 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "24.5528221,46.6102524"
   },
   "7": {
     "id": "7",
@@ -2337,10 +2353,10 @@ window.PROPERTIES_DATA = {
       "assets/images/listings/listing-7/2.jpg",
       "assets/images/listings/listing-7/3.jpg"
     ],
-    "lat": null,
-    "lng": null,
+    "lat": 21.8477222,
+    "lng": 39.0982778,
     "mapsShortUrl": "https://maps.app.goo.gl/TWPsUwKL1wNjHniX8",
-    "directionsUrl": "https://maps.app.goo.gl/TWPsUwKL1wNjHniX8",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=21.8477222,39.0982778",
     "adLicense": "7100280042",
     "adExpiry": "04/05/2027",
     "falLicense": "1100098980",
@@ -2439,6 +2455,7 @@ window.PROPERTIES_DATA = {
         "q": "ما هي مساحة العقار؟",
         "a": "900 م²."
       }
-    ]
+    ],
+    "mapEmbedQuery": "21.8477222,39.0982778"
   }
 };

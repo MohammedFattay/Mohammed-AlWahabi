@@ -153,19 +153,25 @@
             </a>
           </div>
 
-          <!-- Interactive Map Card -->
-          <div class="relative rounded-2xl overflow-hidden bg-surface-container-low border border-fal-gold/25 p-6 sm:p-8 flex flex-col items-center text-center gap-4">
-            <div class="w-14 h-14 rounded-full bg-navy-deep text-fal-gold flex items-center justify-center shadow-lg">
-              <span class="material-symbols-outlined text-3xl">location_on</span>
+          <!-- Interactive Google Map Embed -->
+          <div class="relative rounded-2xl overflow-hidden bg-surface-container-low border border-fal-gold/25">
+            <iframe id="mapIframe" title="خريطة موقع العقار" class="w-full h-72 sm:h-80 border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen src="about:blank"></iframe>
+            <div class="p-4 bg-surface-container-low border-t border-fal-gold/20 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+              <div>
+                <h3 class="font-headline-sm text-sm text-navy-deep font-bold" id="mapCardTitle">—</h3>
+                <p class="font-caption text-xs text-on-surface-variant">اضغط لتحديد المسار من موقعك الحالي مباشرة عبر خرائط Google</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <a id="mapOriginalBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2.5 rounded-xl bg-surface-elevated border border-fal-gold/30 text-navy-deep hover:bg-fal-gold-light font-label-md text-xs font-semibold flex items-center gap-1.5 transition-colors">
+                  <span class="material-symbols-outlined text-fal-gold text-base">open_in_new</span>
+                  <span>فتح الخريطة</span>
+                </a>
+                <a id="mapDirectionsCardBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2.5 rounded-xl bg-fal-gold hover:bg-secondary text-navy-deep hover:text-white font-label-md text-xs font-bold flex items-center gap-1.5 shadow-sm transition-all">
+                  <span class="material-symbols-outlined text-base">near_me</span>
+                  <span>الاتجاه للعقار</span>
+                </a>
+              </div>
             </div>
-            <div>
-              <h3 class="font-headline-sm text-navy-deep font-bold" id="mapCardTitle">—</h3>
-              <p class="font-caption text-xs text-on-surface-variant mt-1">اضغط على الزر أدناه لفتح خرائط Google وتحديد المسار مباشرة من موقعك الحالي إلى العقار</p>
-            </div>
-            <a id="mapDirectionsCardBtn" href="#" target="_blank" rel="noopener noreferrer" class="px-6 py-3 rounded-xl bg-fal-gold hover:bg-secondary text-navy-deep hover:text-white font-label-lg font-bold flex items-center gap-2 shadow-md transition-all">
-              <span class="material-symbols-outlined">near_me</span>
-              <span>تحديد المسار والاتجاه للعقار</span>
-            </a>
           </div>
 
           <div class="grid grid-cols-2 sm:grid-cols-4 gap-3" id="nearbyLandmarksGrid"></div>
@@ -544,6 +550,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // Map & Directions
   document.getElementById('mapLocationDesc').textContent = prop.locationLabel;
   document.getElementById('mapCardTitle').textContent = prop.locationLabel;
+  const mapQuery = prop.mapEmbedQuery || (prop.lat && prop.lng ? `${prop.lat},${prop.lng}` : `${prop.city} ${prop.district}`);
+  document.getElementById('mapIframe').src = `https://maps.google.com/maps?q=${encodeURIComponent(mapQuery)}&hl=ar&z=15&output=embed`;
+  document.getElementById('mapOriginalBtn').href = prop.mapsShortUrl || prop.directionsUrl;
   document.getElementById('mapDirectionsTopBtn').href = prop.directionsUrl;
   document.getElementById('mapDirectionsCardBtn').href = prop.directionsUrl;
   document.getElementById('sideDirectionsBtn').href = prop.directionsUrl;
