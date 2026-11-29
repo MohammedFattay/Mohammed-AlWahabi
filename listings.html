@@ -103,27 +103,34 @@
 </div>
 </section>
 <!-- Interactive Search & Filtering Console -->
-<section class="w-full bg-surface-container-low py-6 px-4 sm:px-8 lg:px-12 sticky top-20 z-40 shadow-sm">
-<div class="max-w-7xl mx-auto flex flex-col gap-4">
-<!-- Top Row: Keyword Search + Quick Type Pills -->
-<div class="flex flex-col lg:flex-row items-center gap-3">
+<section class="w-full bg-surface-container-low py-3.5 md:py-5 px-4 sm:px-8 lg:px-12 relative md:sticky md:top-[112px] z-30 shadow-sm border-b border-fal-gold/15">
+<div class="max-w-7xl mx-auto flex flex-col gap-3">
+<!-- Top Row: Keyword Search + Mobile Filter Toggle + Quick Type Pills -->
+<div class="flex flex-col lg:flex-row items-center gap-2.5 md:gap-3">
+<div class="w-full lg:w-96 flex items-center gap-2">
 <!-- Search Input -->
-<div class="relative w-full lg:w-96 flex items-center">
+<div class="relative flex-1 flex items-center">
 <span class="material-symbols-outlined absolute right-3 text-on-surface-variant text-xl">search</span>
-<input class="w-full pl-4 pr-10 py-2.5 rounded-xl bg-surface-elevated font-body-md text-body-md text-navy-deep placeholder:text-on-surface-variant/60 shadow-sm focus:outline-none focus:ring-2 focus:ring-fal-gold transition-all" id="searchInput" placeholder="ابحث بالحي، رقم الإعلان، نوع العقار أو المعلم..." type="text"/>
+<input class="w-full pl-3 pr-10 py-2 md:py-2.5 rounded-xl bg-surface-elevated font-body-md text-sm text-navy-deep placeholder:text-on-surface-variant/60 shadow-sm focus:outline-none focus:ring-2 focus:ring-fal-gold transition-all" id="searchInput" placeholder="ابحث بالحي، رقم الإعلان، نوع العقار..." type="text"/>
+</div>
+<!-- Mobile Advanced Filters Toggle -->
+<button type="button" id="toggleMobileFiltersBtn" onclick="document.getElementById('advancedFiltersRow').classList.toggle('hidden')" class="md:hidden px-3 py-2 rounded-xl bg-surface-elevated border border-fal-gold/30 text-navy-deep font-label-md text-xs font-semibold flex items-center gap-1 shadow-sm shrink-0">
+<span class="material-symbols-outlined text-fal-gold text-base">tune</span>
+<span>تصفية</span>
+</button>
 </div>
 <!-- Property Types Quick Scroll -->
-<div class="flex items-center gap-2 overflow-x-auto w-full pb-1 lg:pb-0 scrollbar-none" id="typeFilters">
-<button class="filter-type-btn px-4 py-2 rounded-lg bg-navy-deep text-on-primary font-label-md text-label-md font-semibold whitespace-nowrap shadow-sm" data-type="all">الكل (17)</button>
-<button class="filter-type-btn px-4 py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap shadow-sm" data-type="villa">فلل وقصور</button>
-<button class="filter-type-btn px-4 py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap shadow-sm" data-type="apartment">شقق سكنية</button>
-<button class="filter-type-btn px-4 py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap shadow-sm" data-type="floor">أدوار سكنية</button>
-<button class="filter-type-btn px-4 py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap shadow-sm" data-type="land">أراضي ومخططات</button>
-<button class="filter-type-btn px-4 py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-label-md whitespace-nowrap shadow-sm" data-type="building">استثماري وورش</button>
+<div class="flex items-center gap-2 overflow-x-auto w-full pb-0.5 lg:pb-0 no-scrollbar" id="typeFilters">
+<button class="filter-type-btn px-3.5 py-1.5 md:px-4 md:py-2 rounded-lg bg-navy-deep text-on-primary font-label-md text-xs md:text-label-md font-semibold whitespace-nowrap shadow-sm" data-type="all">الكل (17)</button>
+<button class="filter-type-btn px-3.5 py-1.5 md:px-4 md:py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-xs md:text-label-md whitespace-nowrap shadow-sm" data-type="villa">فلل وقصور</button>
+<button class="filter-type-btn px-3.5 py-1.5 md:px-4 md:py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-xs md:text-label-md whitespace-nowrap shadow-sm" data-type="apartment">شقق سكنية</button>
+<button class="filter-type-btn px-3.5 py-1.5 md:px-4 md:py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-xs md:text-label-md whitespace-nowrap shadow-sm" data-type="floor">أدوار سكنية</button>
+<button class="filter-type-btn px-3.5 py-1.5 md:px-4 md:py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-xs md:text-label-md whitespace-nowrap shadow-sm" data-type="land">أراضي ومخططات</button>
+<button class="filter-type-btn px-3.5 py-1.5 md:px-4 md:py-2 rounded-lg bg-surface-elevated text-navy-deep hover:bg-surface-container-high font-label-md text-xs md:text-label-md whitespace-nowrap shadow-sm" data-type="building">استثماري وورش</button>
 </div>
 </div>
-<!-- Bottom Filters Row -->
-<div class="flex flex-wrap items-center justify-between gap-3 pt-2">
+<!-- Bottom Filters Row (Collapsible on Mobile, Always Visible on Desktop) -->
+<div id="advancedFiltersRow" class="hidden md:flex flex-wrap items-center justify-between gap-3 pt-1">
 <div class="flex flex-wrap items-center gap-3">
 <!-- Neighborhood Select -->
 <div class="flex items-center gap-1.5 bg-surface-elevated px-3 py-1.5 rounded-lg shadow-sm">
