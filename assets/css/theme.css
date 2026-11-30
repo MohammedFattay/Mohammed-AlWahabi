@@ -111,3 +111,30 @@
     line-height: 1rem;
   }
 }
+
+
+/* Lightweight SVG icon sizing (replaces 1.1MB Material Symbols font) */
+.ms-icon {
+  display: inline-block;
+  width: 1.15em;
+  height: 1.15em;
+  fill: currentColor;
+  flex-shrink: 0;
+  vertical-align: -0.18em;
+}
+
+/* Reserve exact space for static prototype top banner + fixed header (zero CLS, zero Forced Reflow) */
+main.pt-20 {
+  padding-top: 6.85rem !important;
+}
+main.pt-28 {
+  padding-top: 8.85rem !important;
+}
+@media (max-width: 639px) {
+  main.pt-20 {
+    padding-top: 6.1rem !important;
+  }
+  main.pt-28 {
+    padding-top: 8.1rem !important;
+  }
+}

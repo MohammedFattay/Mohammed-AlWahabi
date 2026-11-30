@@ -38,8 +38,8 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-71/1.jpg",
-      "assets/images/listings/listing-71/2.jpg"
+      "assets/images/listings/listing-71/1.webp",
+      "assets/images/listings/listing-71/2.webp"
     ],
     "lat": 25.0342941,
     "lng": 47.2876434,
@@ -178,8 +178,8 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-1/1.jpg",
-      "assets/images/listings/listing-1/2.jpg"
+      "assets/images/listings/listing-1/1.webp",
+      "assets/images/listings/listing-1/2.webp"
     ],
     "lat": 26.179498,
     "lng": 50.145604,
@@ -324,8 +324,8 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-13/1.jpg",
-      "assets/images/listings/listing-13/2.jpg"
+      "assets/images/listings/listing-13/1.webp",
+      "assets/images/listings/listing-13/2.webp"
     ],
     "lat": null,
     "lng": null,
@@ -470,8 +470,8 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-73/1.jpg",
-      "assets/images/listings/listing-73/2.jpg"
+      "assets/images/listings/listing-73/1.webp",
+      "assets/images/listings/listing-73/2.webp"
     ],
     "lat": 24.4063854,
     "lng": 46.8079946,
@@ -610,7 +610,7 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-72/1.jpg"
+      "assets/images/listings/listing-72/1.webp"
     ],
     "lat": 26.0478204,
     "lng": 43.5545079,
@@ -749,7 +749,7 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-16/1.jpg"
+      "assets/images/listings/listing-16/1.webp"
     ],
     "lat": 26.16223,
     "lng": 50.150428,
@@ -894,22 +894,22 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-74/1.jpg",
-      "assets/images/listings/listing-74/2.jpg",
-      "assets/images/listings/listing-74/3.jpg",
-      "assets/images/listings/listing-74/4.jpg",
-      "assets/images/listings/listing-74/5.jpg",
-      "assets/images/listings/listing-74/6.jpg",
-      "assets/images/listings/listing-74/7.jpg",
-      "assets/images/listings/listing-74/8.jpg",
-      "assets/images/listings/listing-74/9.jpg",
-      "assets/images/listings/listing-74/10.jpg",
-      "assets/images/listings/listing-74/11.jpg",
-      "assets/images/listings/listing-74/12.jpg",
-      "assets/images/listings/listing-74/13.jpg",
-      "assets/images/listings/listing-74/14.jpg",
-      "assets/images/listings/listing-74/15.jpg",
-      "assets/images/listings/listing-74/16.jpg"
+      "assets/images/listings/listing-74/1.webp",
+      "assets/images/listings/listing-74/2.webp",
+      "assets/images/listings/listing-74/3.webp",
+      "assets/images/listings/listing-74/4.webp",
+      "assets/images/listings/listing-74/5.webp",
+      "assets/images/listings/listing-74/6.webp",
+      "assets/images/listings/listing-74/7.webp",
+      "assets/images/listings/listing-74/8.webp",
+      "assets/images/listings/listing-74/9.webp",
+      "assets/images/listings/listing-74/10.webp",
+      "assets/images/listings/listing-74/11.webp",
+      "assets/images/listings/listing-74/12.webp",
+      "assets/images/listings/listing-74/13.webp",
+      "assets/images/listings/listing-74/14.webp",
+      "assets/images/listings/listing-74/15.webp",
+      "assets/images/listings/listing-74/16.webp"
     ],
     "lat": 24.848311,
     "lng": 46.900812,
@@ -1054,9 +1054,9 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-8/1.jpg",
-      "assets/images/listings/listing-8/2.jpg",
-      "assets/images/listings/listing-8/3.jpg"
+      "assets/images/listings/listing-8/1.webp",
+      "assets/images/listings/listing-8/2.webp",
+      "assets/images/listings/listing-8/3.webp"
     ],
     "lat": null,
     "lng": null,
@@ -1201,7 +1201,7 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-3/1.jpg"
+      "assets/images/listings/listing-3/1.webp"
     ],
     "lat": 25.1074444,
     "lng": 46.4194167,
@@ -1340,7 +1340,7 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-9/1.jpg"
+      "assets/images/listings/listing-9/1.webp"
     ],
     "lat": 24.807768,
     "lng": 46.592712,
@@ -1485,9 +1485,9 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-10/1.jpg",
-      "assets/images/listings/listing-10/2.jpg",
-      "assets/images/listings/listing-10/3.jpg"
+      "assets/images/listings/listing-10/1.webp",
+      "assets/images/listings/listing-10/2.webp",
+      "assets/images/listings/listing-10/3.webp"
     ],
     "lat": 24.8154938,
     "lng": 46.5902106,
@@ -1632,7 +1632,7 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-70/1.jpg"
+      "assets/images/listings/listing-70/1.webp"
     ],
     "lat": 24.5342556,
     "lng": 46.7153414,
@@ -1771,7 +1771,7 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-69/1.jpg"
+      "assets/images/listings/listing-69/1.webp"
     ],
     "lat": 24.6673056,
     "lng": 46.75525,
@@ -1916,7 +1916,7 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-68/1.jpg"
+      "assets/images/listings/listing-68/1.webp"
     ],
     "lat": 25.1074444,
     "lng": 46.4194167,
@@ -2055,9 +2055,9 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-5/1.jpg",
-      "assets/images/listings/listing-5/2.jpg",
-      "assets/images/listings/listing-5/3.jpg"
+      "assets/images/listings/listing-5/1.webp",
+      "assets/images/listings/listing-5/2.webp",
+      "assets/images/listings/listing-5/3.webp"
     ],
     "lat": 24.6891686,
     "lng": 46.8348844,
@@ -2202,9 +2202,9 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-6/1.jpg",
-      "assets/images/listings/listing-6/2.jpg",
-      "assets/images/listings/listing-6/3.jpg"
+      "assets/images/listings/listing-6/1.webp",
+      "assets/images/listings/listing-6/2.webp",
+      "assets/images/listings/listing-6/3.webp"
     ],
     "lat": 24.5528221,
     "lng": 46.6102524,
@@ -2349,9 +2349,9 @@ window.PROPERTIES_DATA = {
       }
     ],
     "images": [
-      "assets/images/listings/listing-7/1.jpg",
-      "assets/images/listings/listing-7/2.jpg",
-      "assets/images/listings/listing-7/3.jpg"
+      "assets/images/listings/listing-7/1.webp",
+      "assets/images/listings/listing-7/2.webp",
+      "assets/images/listings/listing-7/3.webp"
     ],
     "lat": 21.8477222,
     "lng": 39.0982778,
