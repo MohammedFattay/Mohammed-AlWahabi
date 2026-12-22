@@ -1,0 +1,23 @@
+{
+  "theme": {
+    "extend": {
+      "colors": {
+        "background": "#fcf9f1",
+        "surface": "#fcf9f1",
+        "surface-container-low": "#f6f3eb",
+        "surface-container": "#f1eee6",
+        "surface-container-high": "#ebe8e0",
+        "surface-elevated": "#FFFFFF",
+        "warm-ivory": "#FDFBF7",
+        "navy-deep": "#081220",
+        "fal-gold": "#C8A864",
+        "fal-gold-light": "#F4EDE0",
+        "secondary": "#775a19",
+        "on-surface": "#1c1c17",
+        "on-surface-variant": "#44474c",
+        "whatsapp-green": "#157A3F",
+        "whatsapp-hover": "#116333"
+      }
+    }
+  }
+}
